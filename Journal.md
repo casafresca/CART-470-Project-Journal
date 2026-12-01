@@ -354,3 +354,31 @@ This gives our arena more room on screen and puts more attention on the players,
 We successfully tested phone control on a real phone. The latest artwork and layout changes also passed code compilation checks for both supported input configurations.
 
 Next, we'll review the updated visuals in Unity, test readability on the exhibition display, and rehearse with a larger group of phone players.
+
+# Development Journal — Multiplayer Mosaic Prototype
+
+Our mosaic prototype has developed into a shared multiplayer game designed for an exhibition. Players explore the same arena, uncover hidden objects, avoid hazards, and push coloured blocks into a central mosaic. These updates focused on making exploration more interesting, improving the shared-screen experience, and bringing our team’s artwork into the game.
+
+We replaced the original labyrinth with removable terrain so players can create their own routes. Players push mosaic blocks instead of carrying them, which means they must clear enough space to get behind each block and guide it toward the centre. A block snaps into the mosaic when its colour matches the target. Players can cross other mosaic spaces to reach the correct position, making the puzzle easier to navigate as it fills up.
+
+We also changed how players find the mosaic pieces. Each supply pocket starts with one coloured block, while the remaining pieces are hidden beneath removable terrain around the arena. Players now need to explore and uncover the pieces required to finish our mosaic. Completing the strawberry unlocks a second level featuring an orange-slice mosaic. We added the **2** key as a shortcut for testing level two.
+
+Bombs and obstacles add risk to exploration. Buried mines become visible when players clear their surroundings, then start a countdown that gives nearby players time to escape or move a block to safety. Portable bombs are also hidden beneath the terrain. Once revealed, they have a short, unlabelled pickup delay so players can recognize what they found before collecting them. These bombs enter the player’s inventory and can be planted later.
+
+Explosions send affected players back to spawn and destroy nearby mosaic blocks, requiring players to retrieve replacement pieces. We adjusted explosion handling so players can move freely during blasts. Buzz saws and lasers add hazards players must dodge while creating routes and pushing blocks.
+
+We added doors that players can open or close, creating opportunities for cooperation and playful interference. Teleporters transport both players and blocks. Some lead into enclosed trap chambers where players cannot dig their way out and must use a teleporter to escape.
+
+The supply pockets now have complete wood barriers, with no entrances. Players cannot remove this wood by walking into it or digging; they must find a bomb and blast an opening. We kept every wood image facing forward, including along the sides of the pockets. Pocket locations, the trap room, and teleporters now move to random positions when the game starts, resets, or changes level. The phone map follows these new layouts.
+
+We improved the presentation for a larger shared-screen audience. Movement is smoother, player tags were adjusted to stay visible without covering characters, and the camera was updated to track active players. We removed the upper and lower information banners and eventually the entire sidebar, giving the arena more screen space.
+
+The game now begins with no players and shows a wide view of the map. Guests join using their phones, and the shared camera resumes following the active players. Phone controllers provide movement, an **A** button for doors, and a **B** button for planting bombs. Players can inspect the map on their phones and highlight their own character on the shared screen.
+
+For the exhibition, we moved the QR code outside the game and prepared a printable version with a fixed joining address. The public HTTPS connection allows guests to join through venue Wi-Fi or mobile data. We also kept keyboard controls and the option to add a second Xbox-controlled player for local testing.
+
+Our team’s artwork now gives the prototype a more consistent visual identity. Mushroom characters use different hat colours and player numbers to help people identify themselves. Sprout doors stand upright when closed and lower when opened. Acorns represent portable bombs, while pine cones represent buried mines.
+
+We gave each level a distinct seasonal environment. Level one uses our autumn background and removable leaf tiles. Level two uses the snowy background and the new snow artwork for removable tiles. Clearing these tiles reveals the winter ground underneath. Resetting or undoing actions restores the appropriate artwork for the current level.
+
+We checked the random arena layouts across 600 generated layouts and compiled the latest changes with both supported input configurations. Our next practical step is testing with a larger group of people to assess player visibility, phone connections, and how clearly the mechanics communicate themselves during exhibition play.
