@@ -371,7 +371,7 @@ We added doors that players can open or close, creating opportunities for cooper
 
 The supply pockets now have complete wood barriers, with no entrances. Players cannot remove this wood by walking into it or digging; they must find a bomb and blast an opening. We kept every wood image facing forward, including along the sides of the pockets. Pocket locations, the trap room, and teleporters now move to random positions when the game starts, resets, or changes level. The phone map follows these new layouts.
 
-We improved the presentation for a larger shared-screen audience. Movement is smoother, player tags were adjusted to stay visible without covering characters, and the camera was updated to track active players. We removed the upper and lower information banners and eventually the entire sidebar, giving the arena more screen space.
+We improved the presentation for a larger shared-screen audience. Movement is smoother, player tags were adjusted to stay visible without covering characters, and the camera now tracks active players. We removed the upper and lower information banners and eventually the entire sidebar, giving the arena more screen space.
 
 The game now begins with no players and shows a wide view of the map. Guests join using their phones, and the shared camera resumes following the active players. Phone controllers provide movement, an **A** button for doors, and a **B** button for planting bombs. Players can inspect the map on their phones and highlight their own character on the shared screen.
 
@@ -381,4 +381,40 @@ Our team’s artwork now gives the prototype a more consistent visual identity. 
 
 We gave each level a distinct seasonal environment. Level one uses our autumn background and removable leaf tiles. Level two uses the snowy background and the new snow artwork for removable tiles. Clearing these tiles reveals the winter ground underneath. Resetting or undoing actions restores the appropriate artwork for the current level.
 
-We checked the random arena layouts across 600 generated layouts and compiled the latest changes with both supported input configurations. Our next practical step is testing with a larger group of people to assess player visibility, phone connections, and how clearly the mechanics communicate themselves during exhibition play.
+We checked the random arena layouts across 600 generated layouts and compiled the latest changes with both supported input configurations. Our next practical step is to test with a larger group to assess player visibility, phone connections, and how clearly the mechanics communicate during exhibition play.
+
+# Final Development Journal — Paws & Pieces: The Foragers’ Grove
+
+This final round of work brought **Paws & Pieces — The Foragers’ Grove** from a Unity prototype to a Windows game our team could share and run at the exhibition. We polished the opening sequence, refined the phone controller, and tested the steps a host and a first-time player would go through to start a session.
+
+## Character art and arena polish
+
+We made the mushroom characters larger and gave them walk animations so they would be easier to follow on a shared screen. We also added more animals and animated vegetable characters to the keyboard player’s preview rotation. Using **Spacebar**, our team could compare different designs in the arena while phone players kept their existing character art.
+
+We gave the two levels distinct visual identities. The first level uses autumn leaves, sprout doors, and dirt teleporters. The second uses a snowy background, removable snow tiles, icicle doors, and snow-covered teleporters. A raised sprout or icicle shows that a door is closed. A low mound shows that it is open. These details help players read the arena while they are moving.
+
+## Gameplay refinements
+
+We fixed a problem where a mosaic block could get stuck against the arena border because the player could no longer get behind it to push it back. We also updated teleporters, including the trap teleporters, so that both players and mosaic blocks can travel through them. These changes mattered because our puzzle depends on pushing blocks through paths players make themselves. A block that gets stuck permanently can prevent everyone from finishing the mosaic.
+
+## Phone controllers and exhibition setup
+
+We kept the directional pad visible as a reference and placed a transparent thumbstick over it. We also adjusted how movement inputs are sent so the phone controller responds more consistently when a player changes direction or releases the stick. Each phone can highlight its own character, which helps players find themselves on the shared screen. We also cleaned up the disconnect flow so the controller closes when a player taps **X**.
+
+Our team moved the QR code off the game screen and onto a printable sign beside the display. That gave the arena more screen space and gave guests one place to look when they wanted to join. The same printed code can be reused after the game restarts because it points to a fixed page that directs guests to the current session.
+
+During Windows testing, we found that the game could start its local controller server even when Cloudflare failed to give it a public address. We added an automatic retry and a **Retry QR connection** button on the title screen. We then verified that the existing printed QR opened the phone controller from the updated Windows build. The title screen shows **Ready to scan** once the public link is ready.
+
+## Title screen and Windows release
+
+The game now opens with a **Made with Unity** splash, followed by our illustrated title card. The title stays on screen for a few seconds; then the characters animate together as they build the strawberry mosaic. The sequence returns to the title card and loops until the host presses **Enter**. At that point, the arena opens with no players spawned, and guests can join from their phones.
+
+We credited **TEAM BEACH** and our team members **Bianca Gauthier, Emma Beldick, Alexandre Casanova-Frascarella, Cheuk Ling Wong, and Hubert Sia** on the title screen.
+
+We packaged the Windows `.exe` and its supporting files in one ZIP so the game can run without installing the Unity Editor. The build opens fullscreen at the monitor’s native resolution. We verified the fullscreen layout and tested both ways to quit in-game. The host can click **Quit** on the title screen or press **Esc** in the arena and confirm.
+
+## Handover and reflection
+
+We added code comments and consolidated the phone-controller explanation in the developer guide so future student developers can trace the connection from the printed QR to Unity. The Windows package also includes a launch guide and printable QR files for the next host.
+
+Testing the standalone build showed us how many details shape the experience before anyone moves a character. The title screen tells the host when to start and tells guests when they can scan. The fullscreen arena gives everyone a clear view of the shared puzzle. The quit controls give the host a clear way to end the session. Those final touches made our game easier to present, play, and hand over.
