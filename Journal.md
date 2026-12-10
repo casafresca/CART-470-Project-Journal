@@ -418,3 +418,24 @@ We packaged the Windows `.exe` and its supporting files in one ZIP so the game c
 We added code comments and consolidated the phone-controller explanation in the developer guide so future student developers can trace the connection from the printed QR to Unity. The Windows package also includes a launch guide and printable QR files for the next host.
 
 Testing the standalone build showed us how many details shape the experience before anyone moves a character. The title screen tells the host when to start and tells guests when they can scan. The fullscreen arena gives everyone a clear view of the shared puzzle. The quit controls give the host a clear way to end the session. Those final touches made our game easier to present, play, and hand over.
+
+
+
+
+## What worked at the exhibition
+
+Many players at the exhibition found our game fun and thought the characters were adorable. It was rewarding to see players work together to complete the mosaic. I also noticed some friendly competition between players. I liked seeing both dynamics in the same game. Everyone had a shared goal, and players still found room to compete with each other along the way.
+
+## What I would improve in the future
+
+I would add a **left-handed layout** to our phone controller. Players could switch the thumbstick to the right side and the action buttons to the left, depending on which hand they prefer to use for movement.
+
+I would also make **digging a separate action**. Right now, players clear dirt by moving into it. Having to press a button to dig through the next tile would make clearing dirt less automatic and give players more reason to think about where they want to open a path.
+
+For the visuals, I would work with our team to **settle on one art style and finish the remaining artwork**. We explored different looks for our characters and environments throughout development. Choosing a direction together would help us finish the characters, tiles, and interface so they feel like they belong in the same game.
+
+## My final thoughts on the project
+
+I’m proud of how our original maze prototype became a collaborative game. Early on, I was focused on whether a player could move through the arena and push a block into the right spot. By the end, our team was thinking about how someone joins, finds their character on the shared screen, and sees their contribution to the mosaic.
+
+My biggest takeaway was how much we learned by watching people play. We designed the mosaic as a shared goal, and the exhibition showed us that players could make the experience their own through cooperation and competition. Seeing people enjoy our characters and work together to finish the picture was a satisfying way to end the project.
